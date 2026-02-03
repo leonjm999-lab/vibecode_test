@@ -1,13 +1,13 @@
 using System;
 
-// 1에서 100 사이의 임의의 숫자 생성
+// 1에서 50 사이의 임의의 숫자 생성
 Random random = new Random();
-int targetNumber = random.Next(1, 101);
+int targetNumber = random.Next(1, 51);
 int attempts = 0;
 bool isCorrect = false;
 
 Console.WriteLine("숫자 맞추기 게임 (Up/Down)을 시작합니다!");
-Console.WriteLine("1부터 100 사이의 숫자를 맞춰보세요.");
+Console.WriteLine("1부터 50 사이의 숫자를 맞춰보세요.");
 
 // 게임 루프: 정답을 맞출 때까지 반복
 while (!isCorrect)
